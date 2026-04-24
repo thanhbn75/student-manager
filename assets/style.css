@@ -1,0 +1,15 @@
+.sm-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.sm-table th, .sm-table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+.sm-table th {
+    background-color: #0073aa;
+    color: white;
+}
